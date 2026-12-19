@@ -10,9 +10,9 @@
   --ink: #f2f1ea;
   --muted: #8d8c84;
   --line: #2a2a27;
-  --accent: #c6ff3a;      /* lima */
-  --accent-ink: #c6ff3a;  /* acento usado como texto */
-  --on-accent: #0e0e0d;
+  --accent: #3b82f6;      /* azul eléctrico */
+  --accent-ink: #60a5fa;  /* acento usado como texto (más claro para fondo oscuro) */
+  --on-accent: #ffffff;
 }
 
 [data-theme="light"] {
@@ -21,9 +21,9 @@
   --ink: #121210;
   --muted: #6a6961;
   --line: #d3d2c8;
-  --accent: #c6ff3a;
-  --accent-ink: #4b7a00;
-  --on-accent: #0e0e0d;
+  --accent: #2563eb;
+  --accent-ink: #1d4ed8;
+  --on-accent: #ffffff;
 }
 
 @theme inline {
