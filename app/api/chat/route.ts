@@ -55,7 +55,7 @@ export async function POST(req: Request) {
       body: JSON.stringify({
         systemInstruction: { parts: [{ text: systemPrompt(lang) }] },
         contents: messages.map((m) => ({ role: m.role === "assistant" ? "model" : "user", parts: [{ text: m.text }] })),
-        generationConfig: { maxOutputTokens: 400, temperature: 0.4 },
+        generationConfig: { maxOutputTokens: 2048, temperature: 0.4 },
       }),
       signal: AbortSignal.timeout(15_000),
     });
@@ -63,12 +63,17 @@ export async function POST(req: Request) {
     if (!res.ok) throw new Error(`Gemini ${res.status}: ${await res.text()}`);
 
     const data = await res.json();
-    const reply: string | undefined = data?.candidates?.[0]?.content?.parts
-      ?.map((p: { text?: string }) => p.text ?? "")
+    const candidate = data?.candidates?.[0];
+    // Se ignoran las partes de "razonamiento" (thought) y se usa solo el texto final
+    const reply: string | undefined = candidate?.content?.parts
+      ?.filter((p: { text?: string; thought?: boolean }) => !p.thought)
+      .map((p: { text?: string }) => p.text ?? "")
       .join("")
       .trim();
 
-    if (!reply) throw new Error("Respuesta vacía de Gemini");
+    if (!reply) {
+      throw new Error(`Respuesta vacía de Gemini (finishReason: ${candidate?.finishReason ?? data?.promptFeedback?.blockReason ?? "desconocido"})`);
+    }
     return NextResponse.json({ reply, source: "ai" });
   } catch (err) {
     console.error("[chat]", err);
