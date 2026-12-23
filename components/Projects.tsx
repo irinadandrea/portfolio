@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { projects, ui } from "@/lib/content";
 import { useLang } from "./LanguageProvider";
 import { Reveal } from "./Reveal";
@@ -45,7 +46,17 @@ export function Projects() {
                   </div>
                 </div>
 
-                <div className="flex flex-col justify-between gap-6">
+                <div className="flex flex-col gap-6">
+                  {pr.image && (
+                    <Image
+                      src={pr.image}
+                      alt={`${t(p.shot)} ${pr.title}`}
+                      width={1280}
+                      height={800}
+                      sizes="(min-width: 1400px) 560px, (min-width: 768px) 42vw, 100vw"
+                      className="h-auto w-full border border-line"
+                    />
+                  )}
                   <ul className="space-y-2">
                     {pr.highlights[lang].map((h) => (
                       <li key={h} className="flex gap-3 text-sm">
@@ -71,10 +82,10 @@ export function Projects() {
                         href={pr.demo}
                         target="_blank"
                         rel="noopener noreferrer"
-                        aria-label={`${t(p.demo)} — ${pr.title}`}
+                        aria-label={`${t(pr.demoLabel ?? p.demo)} — ${pr.title}`}
                         className="inline-flex items-center gap-2 bg-accent px-4 py-2 font-mono text-xs font-bold uppercase text-on-accent transition hover:brightness-95"
                       >
-                        <ExternalIcon /> {t(p.demo)}
+                        <ExternalIcon /> {t(pr.demoLabel ?? p.demo)}
                       </a>
                     )}
                   </div>

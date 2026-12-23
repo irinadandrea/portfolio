@@ -81,8 +81,18 @@ export const ui = {
       en: "I've worked as a full stack developer at Ad Maiora and Findo Tech, and before that in IT support handling 50 to 100 tickets a day. That mix taught me to write code with the end user in mind.",
     },
     p2: {
-      es: "Me formé en Fundación Integrar y trabajo cómodo en equipo: ramas por feature, PRs chicos, Conventional Commits y revisión de código. También estoy en 4to año de Abogacía en la UNLP, lo que suma redacción y atención al detalle.",
-      en: "I trained at Fundación Integrar and I'm comfortable in teams: feature branches, small PRs, Conventional Commits and code review. I'm also in my 4th year of Law at UNLP, which adds strong writing and attention to detail.",
+      es: "Me formé en Fundación Integrar y trabajo cómodo en equipo: ramas por feature, PRs chicos, Conventional Commits y revisión de código.",
+      en: "I trained at Fundación Integrar and I'm comfortable in teams: feature branches, small PRs, Conventional Commits and code review.",
+    },
+    legalTitle: { es: "Derecho + tecnología", en: "Law + technology" },
+    legal: {
+      es: "Estoy en 4to año de Abogacía en la UNLP y trabajé casi tres años en un estudio jurídico. Conozco el lenguaje de expedientes, escritos y normas, algo útil para equipos de legaltech, fintech y compliance.",
+      en: "I'm in my 4th year of Law at UNLP and spent almost three years working at a law firm. I know the language of case files, filings and regulations, which is useful for legaltech, fintech and compliance teams.",
+    },
+    languagesTitle: { es: "Idiomas", en: "Languages" },
+    languages: {
+      es: [["Español", "Nativo"], ["Inglés", "Intermedio, oral y escrito"]],
+      en: [["Spanish", "Native"], ["English", "Intermediate, spoken and written"]],
     },
     photoLabel: { es: "IRINA_D.JPG", en: "IRINA_D.JPG" },
   },
@@ -101,6 +111,7 @@ export const ui = {
     demo: { es: "Ver sitio", en: "Live site" },
     team: { es: "En equipo", en: "Team" },
     solo: { es: "Individual", en: "Solo" },
+    shot: { es: "Captura de", en: "Screenshot of" },
   },
   stack: {
     label: { es: "Stack y herramientas", en: "Stack & tools" },
@@ -114,6 +125,7 @@ export const ui = {
   education: {
     label: { es: "Formación", en: "Education" },
     title: { es: "Aprendizaje", en: "Learning" },
+    cert: { es: "Ver certificado", en: "View certificate" },
   },
   contact: {
     label: { es: "Contacto", en: "Contact" },
@@ -213,9 +225,32 @@ export type Project = {
   stack: string[];
   repo?: string;
   demo?: string;
+  // Texto del botón de la demo, si no es "Ver sitio"
+  demoLabel?: T;
+  // Captura en public/projects/ (1280x800)
+  image?: string;
 };
 
 export const projects: Project[] = [
+  {
+    slug: "vitrina-local",
+    title: "Vitrina Local",
+    category: { es: "Proyecto propio · Web + IA", en: "Own project · Web + AI" },
+    year: "2026",
+    team: false,
+    description: {
+      es: "Sitio de servicios digitales para negocios locales, con un asistente de IA y dos demos de chat que se pueden probar en vivo.",
+      en: "Website offering digital services to local businesses, with an AI assistant and two chat demos you can try live.",
+    },
+    highlights: {
+      es: ["Asistente de IA conectado a la API de Gemini", "Demo de turnos para una estética", "Demo de calificación de leads para una inmobiliaria", "Planes en pesos y dólares"],
+      en: ["AI assistant connected to the Gemini API", "Booking chat demo for a beauty salon", "Lead qualification demo for a real estate agency", "Plans in Argentine pesos and US dollars"],
+    },
+    stack: ["Next.js", "TypeScript", "Tailwind", "Gemini API"],
+    repo: "https://github.com/irinadandrea/vitrina-local",
+    demo: "https://agenciavitrinalocal.vercel.app",
+    image: "/projects/vitrina-local.jpg",
+  },
   {
     slug: "warranty-api",
     title: "Warranty API",
@@ -227,11 +262,14 @@ export const projects: Project[] = [
       en: "Backend to manage product warranties, with production-minded authentication and security.",
     },
     highlights: {
-      es: ["JWT con access + refresh token y bcrypt", "CRUD protegido con validación global", "Helmet, CORS y rate limiting", "PostgreSQL + Prisma, deploy en Railway"],
-      en: ["JWT with access + refresh tokens and bcrypt", "Protected CRUD with global validation", "Helmet, CORS and rate limiting", "PostgreSQL + Prisma, deployed on Railway"],
+      es: ["JWT con access + refresh token y bcrypt", "CRUD protegido con validación global", "Helmet, CORS y rate limiting", "PostgreSQL + Prisma, documentada con Swagger"],
+      en: ["JWT with access + refresh tokens and bcrypt", "Protected CRUD with global validation", "Helmet, CORS and rate limiting", "PostgreSQL + Prisma, documented with Swagger"],
     },
-    stack: ["NestJS", "TypeScript", "Prisma", "PostgreSQL", "JWT"],
+    stack: ["NestJS", "TypeScript", "Prisma", "PostgreSQL", "JWT", "Swagger"],
     repo: "https://github.com/irinadandrea/warranty-api",
+    demo: "/demos/warranty-api/index.html",
+    demoLabel: { es: "Ver documentación", en: "View API docs" },
+    image: "/projects/warranty-api.jpg",
   },
   {
     slug: "programadores-argentina",
@@ -244,11 +282,12 @@ export const projects: Project[] = [
       en: "Platform for the Programadores Argentina community with news, job posts and profiles. Final team capstone project.",
     },
     highlights: {
-      es: ["Arquitectura feature-first en Next.js 16", "Formularios con React Hook Form + Zod", "Estado persistente con Zustand", "Datos detrás de una capa api.ts lista para el backend"],
-      en: ["Feature-first architecture on Next.js 16", "Forms with React Hook Form + Zod", "Persistent state with Zustand", "Data behind an api.ts layer, ready for the backend"],
+      es: ["Mi aporte: CRUD de proyectos y moderación de administradores en NestJS", "Mi aporte: tests unitarios y e2e de permisos (401, 403 y 404)", "Front-end en Next.js 16 con arquitectura feature-first"],
+      en: ["My part: projects CRUD and admin moderation in NestJS", "My part: unit and e2e permission tests (401, 403 and 404)", "Next.js 16 front end with a feature-first architecture"],
     },
-    stack: ["Next.js", "React", "TypeScript", "Tailwind", "Zustand", "Zod"],
+    stack: ["Next.js", "NestJS", "TypeScript", "Tailwind", "Zustand", "Zod"],
     repo: "https://github.com/irinadandrea/Integral-Full-Tec-Project",
+    image: "/projects/programadores-argentina.jpg",
   },
   {
     slug: "smartflash",
@@ -267,6 +306,7 @@ export const projects: Project[] = [
     stack: ["Next.js", "TypeScript", "React", "Vercel"],
     repo: "https://github.com/irinadandrea/Flashcards-G7",
     demo: "https://flashcards-g7.vercel.app",
+    image: "/projects/smartflash.jpg",
   },
   {
     slug: "northpeak",
@@ -284,7 +324,6 @@ export const projects: Project[] = [
     },
     stack: ["WordPress", "PHP", "MySQL", "HTML", "CSS"],
     repo: "https://github.com/irinadandrea/northpeak-wordpress-multisite",
-    demo: "http://northpeakdigital.great-site.net/",
   },
   {
     slug: "jobhunter-ai",
@@ -297,11 +336,10 @@ export const projects: Project[] = [
       en: "Desktop app to organize an IT job search: openings, companies, recruiters and stats.",
     },
     highlights: {
-      es: ["Sesión persistente de LinkedIn con Playwright", "Base de datos SQLite", "Interfaz con CustomTkinter", "Próximo: adaptación de CV con IA"],
-      en: ["Persistent LinkedIn session with Playwright", "SQLite database", "CustomTkinter interface", "Next up: AI-tailored CVs"],
+      es: ["Sesión persistente de LinkedIn con Playwright", "Base de datos SQLite", "Interfaz con CustomTkinter en desarrollo", "Próximo: adaptación de CV con IA"],
+      en: ["Persistent LinkedIn session with Playwright", "SQLite database", "CustomTkinter interface in progress", "Next up: AI-tailored CVs"],
     },
     stack: ["Python", "Playwright", "SQLite", "CustomTkinter"],
-    repo: "https://github.com/irinadandrea/JobHunter-AI",
   },
   {
     slug: "bella-piel",
@@ -317,8 +355,11 @@ export const projects: Project[] = [
       es: ["Motor de turnos que evita superposiciones", "Descuentos para clientas VIP y cupones", "Reglas de negocio documentadas"],
       en: ["Booking engine that prevents overlaps", "Discounts for VIP clients and coupons", "Documented business rules"],
     },
-    stack: ["JavaScript", "Git"],
+    stack: ["TypeScript", "JavaScript", "React"],
     repo: "https://github.com/irinadandrea/estetica-bella-piel-turnos",
+    demo: "/demos/bella-piel",
+    demoLabel: { es: "Probar demo", en: "Try the demo" },
+    image: "/projects/bella-piel.jpg",
   },
   {
     slug: "food-roulette",
@@ -337,6 +378,7 @@ export const projects: Project[] = [
     stack: ["HTML", "CSS", "JavaScript"],
     repo: "https://github.com/irinadandrea/food-roulette-grupo2",
     demo: "https://irinadandrea.github.io/food-roulette-grupo2/",
+    image: "/projects/food-roulette.jpg",
   },
 ];
 
@@ -370,11 +412,21 @@ export const experience: { role: T; company: string; period: T; points: { es: st
       en: ["50 to 100+ tickets per day", "Technical support, customer service and some development"],
     },
   },
+  {
+    role: { es: "Secretaria administrativa", en: "Administrative Assistant" },
+    company: "Estudio Jurídico López y Asoc.",
+    period: { es: "Feb 2020 — Dic 2022 · Buenos Aires", en: "Feb 2020 — Dec 2022 · Buenos Aires" },
+    points: {
+      es: ["Seguimiento de expedientes, escritos y trámites en juzgados", "Atención a clientes y manejo de agenda"],
+      en: ["Case file tracking, legal documents and court filings", "Client service and calendar management"],
+    },
+  },
 ];
 
 // ---------- Formación ----------
 
-export const education: { title: T; place: string; period: string }[] = [
+// cert: link público al certificado (opcional). Si está, se muestra "Ver certificado".
+export const education: { title: T; place: string; period: string; cert?: string }[] = [
   { title: { es: "Capacitación Full Stack", en: "Full Stack Program" }, place: "Fundación Pescar", period: "2026 —" },
   { title: { es: "Ingeniería en Informática (3er año)", en: "Computer Engineering (3rd year)" }, place: "Universidad Nacional Arturo Jauretche — UNAJ", period: "2023 —" },
   { title: { es: "Abogacía (4to año)", en: "Law (4th year)" }, place: "Universidad Nacional de La Plata — UNLP", period: "2018 —" },

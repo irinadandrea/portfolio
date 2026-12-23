@@ -62,6 +62,24 @@ export function About() {
             <p>{t(a.p1)}</p>
             <p>{t(a.p2)}</p>
           </Reveal>
+
+          <Reveal delay={250} className="mt-10 grid gap-8 border-t border-line pt-8 md:grid-cols-2 md:gap-6">
+            <div>
+              <h4 className="text-xl font-bold">{t(a.legalTitle)}</h4>
+              <p className="mt-3 leading-relaxed text-muted">{t(a.legal)}</p>
+            </div>
+            <div>
+              <h4 className="text-xl font-bold">{t(a.languagesTitle)}</h4>
+              <dl className="mt-3 space-y-2">
+                {a.languages[lang].map(([name, level]) => (
+                  <div key={name} className="flex flex-wrap gap-x-3">
+                    <dt>{name}</dt>
+                    <dd className="text-muted">{level}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          </Reveal>
         </div>
       </div>
     </section>

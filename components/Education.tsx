@@ -20,6 +20,11 @@ export function Education() {
                 <div>
                   <p className="text-xl font-bold sm:text-2xl">{t(e.title)}</p>
                   <p className="mt-1 font-mono text-xs uppercase text-muted">{e.place}</p>
+                  {e.cert && (
+                    <a href={e.cert} target="_blank" rel="noopener noreferrer" className="mt-2 inline-block font-mono text-xs uppercase text-accent-ink underline underline-offset-4">
+                      {t(ui.education.cert)} ↗
+                    </a>
+                  )}
                 </div>
                 <span className="font-mono text-sm text-muted">{e.period}</span>
               </li>

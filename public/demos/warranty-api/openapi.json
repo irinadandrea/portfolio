@@ -1,0 +1,362 @@
+{
+ "openapi": "3.0.0",
+ "paths": {
+  "/auth/register": {
+   "post": {
+    "operationId": "AuthController_register",
+    "parameters": [],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/RegisterDto"
+       }
+      }
+     }
+    },
+    "responses": {
+     "201": {
+      "description": ""
+     }
+    },
+    "summary": "Crear una cuenta",
+    "tags": [
+     "auth"
+    ]
+   }
+  },
+  "/auth/login": {
+   "post": {
+    "operationId": "AuthController_login",
+    "parameters": [],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/LoginDto"
+       }
+      }
+     }
+    },
+    "responses": {
+     "201": {
+      "description": ""
+     }
+    },
+    "summary": "Iniciar sesión: devuelve access y refresh token",
+    "tags": [
+     "auth"
+    ]
+   }
+  },
+  "/auth/refresh": {
+   "post": {
+    "operationId": "AuthController_refresh",
+    "parameters": [],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/RefreshTokenDto"
+       }
+      }
+     }
+    },
+    "responses": {
+     "201": {
+      "description": ""
+     }
+    },
+    "summary": "Renovar el access token",
+    "tags": [
+     "auth"
+    ]
+   }
+  },
+  "/warranties": {
+   "post": {
+    "operationId": "WarrantyController_create",
+    "parameters": [],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/CreateWarrantyDto"
+       }
+      }
+     }
+    },
+    "responses": {
+     "201": {
+      "description": ""
+     }
+    },
+    "security": [
+     {
+      "bearer": []
+     }
+    ],
+    "summary": "Crear una garantía",
+    "tags": [
+     "warranties"
+    ]
+   },
+   "get": {
+    "operationId": "WarrantyController_findAll",
+    "parameters": [],
+    "responses": {
+     "200": {
+      "description": "",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object"
+        }
+       }
+      }
+     }
+    },
+    "security": [
+     {
+      "bearer": []
+     }
+    ],
+    "summary": "Listar mis garantías",
+    "tags": [
+     "warranties"
+    ]
+   }
+  },
+  "/warranties/{id}": {
+   "get": {
+    "operationId": "WarrantyController_findOne",
+    "parameters": [
+     {
+      "name": "id",
+      "required": true,
+      "in": "path",
+      "schema": {
+       "type": "string"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": ""
+     }
+    },
+    "security": [
+     {
+      "bearer": []
+     }
+    ],
+    "summary": "Ver una garantía",
+    "tags": [
+     "warranties"
+    ]
+   },
+   "patch": {
+    "operationId": "WarrantyController_update",
+    "parameters": [
+     {
+      "name": "id",
+      "required": true,
+      "in": "path",
+      "schema": {
+       "type": "string"
+      }
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/UpdateWarrantyDto"
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": ""
+     }
+    },
+    "security": [
+     {
+      "bearer": []
+     }
+    ],
+    "summary": "Actualizar una garantía",
+    "tags": [
+     "warranties"
+    ]
+   },
+   "delete": {
+    "operationId": "WarrantyController_remove",
+    "parameters": [
+     {
+      "name": "id",
+      "required": true,
+      "in": "path",
+      "schema": {
+       "type": "string"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": ""
+     }
+    },
+    "security": [
+     {
+      "bearer": []
+     }
+    ],
+    "summary": "Borrar una garantía",
+    "tags": [
+     "warranties"
+    ]
+   }
+  },
+  "/warranties/expired/cleanup": {
+   "delete": {
+    "operationId": "WarrantyController_cleanupExpired",
+    "parameters": [],
+    "responses": {
+     "200": {
+      "description": ""
+     }
+    },
+    "security": [
+     {
+      "bearer": []
+     }
+    ],
+    "summary": "Borrar mis garantías vencidas",
+    "tags": [
+     "warranties"
+    ]
+   }
+  }
+ },
+ "info": {
+  "title": "Warranty API",
+  "description": "API REST para gestionar garantías de productos.",
+  "version": "1.0",
+  "contact": {}
+ },
+ "tags": [],
+ "servers": [],
+ "components": {
+  "securitySchemes": {
+   "bearer": {
+    "scheme": "bearer",
+    "bearerFormat": "JWT",
+    "type": "http"
+   }
+  },
+  "schemas": {
+   "RegisterDto": {
+    "type": "object",
+    "properties": {
+     "email": {
+      "type": "string",
+      "format": "email"
+     },
+     "password": {
+      "type": "string",
+      "minLength": 8
+     },
+     "name": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "required": [
+     "email",
+     "password",
+     "name"
+    ]
+   },
+   "LoginDto": {
+    "type": "object",
+    "properties": {
+     "email": {
+      "type": "string",
+      "format": "email"
+     },
+     "password": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "required": [
+     "email",
+     "password"
+    ]
+   },
+   "RefreshTokenDto": {
+    "type": "object",
+    "properties": {
+     "refreshToken": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "refreshToken"
+    ]
+   },
+   "CreateWarrantyDto": {
+    "type": "object",
+    "properties": {
+     "productName": {
+      "type": "string",
+      "minLength": 1
+     },
+     "purchaseDate": {
+      "format": "date-time",
+      "type": "string"
+     },
+     "expiresAt": {
+      "format": "date-time",
+      "type": "string"
+     },
+     "receiptImage": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "productName",
+     "purchaseDate",
+     "expiresAt"
+    ]
+   },
+   "UpdateWarrantyDto": {
+    "type": "object",
+    "properties": {
+     "productName": {
+      "type": "string",
+      "minLength": 1
+     },
+     "purchaseDate": {
+      "format": "date-time",
+      "type": "string"
+     },
+     "expiresAt": {
+      "format": "date-time",
+      "type": "string"
+     },
+     "receiptImage": {
+      "type": "string"
+     }
+    }
+   }
+  }
+ }
+}

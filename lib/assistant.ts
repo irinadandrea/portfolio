@@ -8,7 +8,7 @@ export function buildProfileContext(): string {
   lines.push(`Nombre: ${site.name}`);
   lines.push(`Rol: ${ui.hero.kicker.es}. Ubicación: Florencio Varela, Buenos Aires, Argentina.`);
   lines.push(`Disponibilidad: disponible para trabajar, remoto o híbrido.`);
-  lines.push(`Sobre ella: ${ui.about.p1.es} ${ui.about.p2.es}`);
+  lines.push(`Sobre ella: ${ui.about.p1.es} ${ui.about.p2.es} ${ui.about.legal.es}`);
   lines.push(`Actualmente: ${ui.about.now.es.join("; ")}.`);
   lines.push(`Idiomas: español nativo, inglés intermedio (oral y escrito).`);
   lines.push(`CV descargable: ${site.url}${site.cvUrl.es} (español) y ${site.url}${site.cvUrl.en} (inglés). También hay un botón "Descargar CV" en el portfolio.`);
@@ -23,7 +23,7 @@ export function buildProfileContext(): string {
   for (const p of projects) {
     lines.push(
       `- ${p.title} (${p.category.es}, ${p.team ? "en equipo" : "individual"}, ${p.year}): ${p.description.es} ${p.highlights.es.join("; ")}. Stack: ${p.stack.join(", ")}.` +
-        (p.demo ? ` Demo: ${p.demo}.` : "") +
+        (p.demo ? ` Demo: ${new URL(p.demo, site.url).href}.` : "") +
         (p.repo ? ` Código: ${p.repo}.` : ""),
     );
   }
