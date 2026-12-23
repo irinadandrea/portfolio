@@ -278,12 +278,12 @@ export const projects: Project[] = [
     year: "2026",
     team: true,
     description: {
-      es: "Plataforma para la comunidad Programadores Argentina con noticias, ofertas laborales y perfiles. Proyecto final integrador en equipo.",
-      en: "Platform for the Programadores Argentina community with news, job posts and profiles. Final team capstone project.",
+      es: "Plataforma para que programadores publiquen proyectos, busquen colaboradores y reciban aportes (Integral Full Tec). Proyecto final integrador en equipo.",
+      en: "Platform where programmers publish projects, find collaborators and receive contributions (Integral Full Tec). Final team capstone project.",
     },
     highlights: {
-      es: ["Mi aporte: CRUD de proyectos y moderación de administradores en NestJS", "Mi aporte: tests unitarios y e2e de permisos (401, 403 y 404)", "Front-end en Next.js 16 con arquitectura feature-first"],
-      en: ["My part: projects CRUD and admin moderation in NestJS", "My part: unit and e2e permission tests (401, 403 and 404)", "Next.js 16 front end with a feature-first architecture"],
+      es: ["Mi aporte: módulo de proyectos completo, API en NestJS y pantallas en Next.js", "Mi aporte: explorador con filtros en la URL y moderación de administradores", "Mi aporte: tests unitarios y e2e de permisos (401, 403 y 404)", "Front-end en Next.js 16 con arquitectura feature-first"],
+      en: ["My part: the full projects module, NestJS API and Next.js screens", "My part: explorer with URL filters and admin moderation", "My part: unit and e2e permission tests (401, 403 and 404)", "Next.js 16 front end with a feature-first architecture"],
     },
     stack: ["Next.js", "NestJS", "TypeScript", "Tailwind", "Zustand", "Zod"],
     repo: "https://github.com/irinadandrea/Integral-Full-Tec-Project",
