@@ -46,16 +46,16 @@ export const ui = {
     role: { es: "Rol", en: "Role" },
     roleValue: { es: "Full Stack Jr · WordPress", en: "Full Stack Jr · WordPress" },
     location: { es: "Ubicación", en: "Location" },
-    locationValue: { es: "Buenos Aires, AR", en: "Buenos Aires, AR" },
+    locationValue: { es: "Florencio Varela, Buenos Aires", en: "Florencio Varela, Buenos Aires" },
     studies: { es: "Estudios", en: "Studies" },
-    studiesValue: { es: "Ing. Informática · UNAJ", en: "Computer Eng. · UNAJ" },
+    studiesValue: { es: "Informática (UNAJ) y Abogacía (UNLP)", en: "Computer Eng. (UNAJ) & Law (UNLP)" },
     time: { es: "Hora local", en: "Local time" },
     available: { es: "Disponible para trabajar", en: "Open to work" },
     availableCta: { es: "Remoto o híbrido · Escribime", en: "Remote or hybrid · Message me" },
   },
   marquee: {
-    es: ["Disponible para trabajar", "React · Next.js · NestJS", "Buenos Aires, AR", "Código prolijo y documentado", "Full Stack Jr"],
-    en: ["Open to work", "React · Next.js · NestJS", "Buenos Aires, AR", "Clean, documented code", "Junior Full Stack"],
+    es: ["Disponible para trabajar", "React · Next.js · NestJS", "Florencio Varela, Buenos Aires", "Código prolijo y documentado", "Full Stack Jr"],
+    en: ["Open to work", "React · Next.js · NestJS", "Florencio Varela, Buenos Aires", "Clean, documented code", "Junior Full Stack"],
   },
   about: {
     label: { es: "Sobre mí", en: "About me" },
@@ -66,12 +66,14 @@ export const ui = {
       es: [
         "Capacitándome como Full Stack en Fundación Pescar",
         "Desarrollando JobHunter AI, mi app para organizar búsquedas IT",
-        "Cursando 3er año de Ingeniería en Informática",
+        "Cursando 3er año de Ingeniería en Informática (UNAJ)",
+        "Cursando 4to año de Abogacía (UNLP)",
       ],
       en: [
         "Full Stack training at Fundación Pescar",
         "Building JobHunter AI, my app to organize IT job searches",
-        "In my 3rd year of Computer Engineering",
+        "In my 3rd year of Computer Engineering (UNAJ)",
+        "In my 4th year of Law (UNLP)",
       ],
     },
     p1: {
@@ -79,8 +81,8 @@ export const ui = {
       en: "I've worked as a full stack developer at Ad Maiora and Findo Tech, and before that in IT support handling 50 to 100 tickets a day. That mix taught me to write code with the end user in mind.",
     },
     p2: {
-      es: "Me formé en Fundación Integrar y trabajo cómodo en equipo: ramas por feature, PRs chicos, Conventional Commits y revisión de código. También estudio Abogacía en la UNLP, lo que suma redacción y atención al detalle.",
-      en: "I trained at Fundación Integrar and I'm comfortable in teams: feature branches, small PRs, Conventional Commits and code review. I also study Law at UNLP, which adds strong writing and attention to detail.",
+      es: "Me formé en Fundación Integrar y trabajo cómodo en equipo: ramas por feature, PRs chicos, Conventional Commits y revisión de código. También estoy en 4to año de Abogacía en la UNLP, lo que suma redacción y atención al detalle.",
+      en: "I trained at Fundación Integrar and I'm comfortable in teams: feature branches, small PRs, Conventional Commits and code review. I'm also in my 4th year of Law at UNLP, which adds strong writing and attention to detail.",
     },
     photoLabel: { es: "IRINA_D.JPG", en: "IRINA_D.JPG" },
   },
@@ -125,7 +127,7 @@ export const ui = {
     gmail: { es: "Gmail", en: "Gmail" },
     whatsapp: { es: "WhatsApp", en: "WhatsApp" },
     status: { es: "Estado", en: "Status" },
-    statusValue: { es: "Disponible · Buenos Aires", en: "Available · Buenos Aires" },
+    statusValue: { es: "Disponible · Florencio Varela", en: "Available · Florencio Varela" },
     mailSubject: { es: "Contacto desde tu portfolio", en: "Contact from your portfolio" },
     waText: {
       es: "Hola Irina, vi tu portfolio y me gustaría hablar con vos.",
@@ -375,6 +377,7 @@ export const experience: { role: T; company: string; period: T; points: { es: st
 export const education: { title: T; place: string; period: string }[] = [
   { title: { es: "Capacitación Full Stack", en: "Full Stack Program" }, place: "Fundación Pescar", period: "2026 —" },
   { title: { es: "Ingeniería en Informática (3er año)", en: "Computer Engineering (3rd year)" }, place: "Universidad Nacional Arturo Jauretche — UNAJ", period: "2023 —" },
+  { title: { es: "Abogacía (4to año)", en: "Law (4th year)" }, place: "Universidad Nacional de La Plata — UNLP", period: "2018 —" },
   { title: { es: "Desarrollo Web Full Stack", en: "Full Stack Web Development" }, place: "Fundación Integrar", period: "2026" },
   { title: { es: "ONE — Agentes de IA", en: "ONE — AI Agents" }, place: "Alura", period: "2026" },
   { title: { es: "QA Tester", en: "QA Tester" }, place: "PROEM", period: "2025" },

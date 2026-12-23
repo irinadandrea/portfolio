@@ -6,7 +6,7 @@ import { education, experience, projects, site, stack, stackCategories, ui, type
 export function buildProfileContext(): string {
   const lines: string[] = [];
   lines.push(`Nombre: ${site.name}`);
-  lines.push(`Rol: ${ui.hero.kicker.es}. Ubicación: Buenos Aires, Argentina.`);
+  lines.push(`Rol: ${ui.hero.kicker.es}. Ubicación: Florencio Varela, Buenos Aires, Argentina.`);
   lines.push(`Disponibilidad: disponible para trabajar, remoto o híbrido.`);
   lines.push(`Sobre ella: ${ui.about.p1.es} ${ui.about.p2.es}`);
   lines.push(`Actualmente: ${ui.about.now.es.join("; ")}.`);
@@ -90,8 +90,8 @@ export function localAnswer(question: string, lang: Lang): string {
   }
   if (has(q, ["disponib", "availab", "remoto", "remote", "hibrid", "hybrid", "cuando", "start"])) {
     return es
-      ? "Sí, Irina está disponible para trabajar, en modalidad remota o híbrida. Vive en Buenos Aires, Argentina."
-      : "Yes, Irina is open to work, remote or hybrid. She's based in Buenos Aires, Argentina.";
+      ? "Sí, Irina está disponible para trabajar, en modalidad remota o híbrida. Vive en Florencio Varela, Buenos Aires, Argentina."
+      : "Yes, Irina is open to work, remote or hybrid. She's based in Florencio Varela, Buenos Aires, Argentina.";
   }
   if (has(q, ["ingles", "english", "idioma", "language"])) {
     return es ? "Irina tiene inglés intermedio, oral y escrito." : "Irina has intermediate spoken and written English.";

@@ -104,7 +104,7 @@ export function Contact() {
         <div className="mx-auto flex max-w-[1400px] flex-col gap-2 px-5 py-6 font-mono text-xs uppercase text-muted sm:flex-row sm:justify-between sm:px-8">
           <span>© {new Date().getFullYear()} {site.name}</span>
           <span>{t(ui.footer.built)}</span>
-          <span>Buenos Aires, AR</span>
+          <span>Florencio Varela, Buenos Aires, AR</span>
         </div>
       </footer>
     </section>
