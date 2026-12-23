@@ -1,7 +1,19 @@
 # Portfolio – Irina D'Andrea
 
+**Sitio:** https://irina-dandrea.vercel.app
+
+[![Vista previa del portfolio](app/opengraph-image.jpg)](https://irina-dandrea.vercel.app)
+
 Portfolio personal hecho con **Next.js 16 (App Router) + TypeScript + Tailwind CSS 4**.
-Estilo editorial, bilingüe (español / inglés), tema oscuro y claro, responsive, con asistente de IA, botones de WhatsApp y Gmail, y SEO (metadata, Open Graph, sitemap y robots).
+Está en español e inglés, tiene tema oscuro y claro, asistente de IA y botones de contacto.
+
+## Demos
+
+| Bella Piel: reserva de turnos | Warranty API: documentación |
+|---|---|
+| [![Demo de turnos](public/projects/bella-piel.jpg)](https://irina-dandrea.vercel.app/demos/bella-piel) | [![Documentación de la API](public/projects/warranty-api.jpg)](https://irina-dandrea.vercel.app/demos/warranty-api/index.html) |
+
+Los últimos cambios están en el [historial](CHANGELOG.md).
 
 ## Correrlo en local
 
@@ -18,8 +30,9 @@ Todo el contenido está en **`lib/content.ts`**: textos, proyectos, experiencia,
 No hace falta tocar los componentes para cambiar información.
 
 - **Foto:** copiá tu foto a `public/` (por ejemplo `public/irina.jpg`) y poné `photo: "/irina.jpg"` en `site`. Sin foto se muestra un monograma.
-- **CV descargable:** copiá tu PDF a `public/` (por ejemplo `public/cv-irina-dandrea.pdf`) y poné `cvUrl: "/cv-irina-dandrea.pdf"` en `site`.
-- **Proyectos:** se agregan o sacan en el array `projects`. El número (01 / 07) se calcula solo.
+- **CV descargable:** los PDF están en `public/cv/`, uno por idioma, y se configuran en `site.cvUrl`.
+- **Proyectos:** se agregan o sacan en el array `projects`. El número se calcula solo. La captura va en `public/projects/` (1280x800) y se indica en `image`.
+- **Certificados:** agregá `cert: "https://..."` a un ítem de `education` y aparece "Ver certificado".
 - **Dominio:** cuando tengas la URL final de Vercel, cambiala en `site.url` (se usa para SEO y el sitemap).
 
 ## Asistente de IA
@@ -57,5 +70,6 @@ Cada `git push` a `main` vuelve a deployar automáticamente.
 app/          layout (SEO, fuentes y tema), página, sitemap, robots, ícono
 components/   una sección por archivo + idioma, tema, reloj y animaciones
 app/api/chat  endpoint del asistente de IA (Gemini + respaldo local)
-lib/          content.ts → todo el contenido · assistant.ts → lógica del asistente
+app/demos     demo de turnos de Bella Piel
+lib/          content.ts → todo el contenido · assistant.ts → lógica del asistente · turnos.ts → motor de turnos
 ```

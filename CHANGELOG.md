@@ -1,0 +1,16 @@
+# Historial de cambios
+
+## 23/12/2026
+
+- Capturas en los proyectos y link a cada demo.
+- Vitrina Local como proyecto propio.
+- Demo de reserva de turnos de Estética Bella Piel (`/demos/bella-piel`).
+- Documentación de Warranty API con Swagger (`/demos/warranty-api/index.html`).
+- Programadores Argentina con la versión final del equipo y mi aporte.
+- Sección "Derecho + tecnología", idiomas y experiencia en estudio jurídico.
+- Abogacía (UNLP) en Formación y ubicación en Florencio Varela.
+- Imagen de vista previa para compartir el link.
+
+## 19/12/2026
+
+- Primera versión publicada en Vercel: español e inglés, tema claro y oscuro, CV descargable y asistente de IA.
