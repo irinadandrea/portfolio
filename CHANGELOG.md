@@ -13,6 +13,9 @@
 - Warranty API publicada en Vercel con base en Neon: el proyecto ahora enlaza a la API en vivo.
 - Programadores Argentina publicada (web, API y base de datos) con link a la demo en vivo.
 - Certificados de Fundación Integrar (IntegrarTEC 2.0) y PROEM en Formación.
+- Vigente: web completa para Warranty API, con registro, panel de garantías y demo en un clic.
+- NorthPeak Digital otra vez en vivo: copia estática (`/demos/northpeak`) y WordPress real en Playground.
+- Food Roulette: corregido el archivo de recetas que dejaba los filtros sin opciones.
 
 ## 19/12/2026
 
