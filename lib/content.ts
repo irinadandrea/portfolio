@@ -207,7 +207,6 @@ export const stack: { name: string; cat: StackCat; tag: string }[] = [
   { name: "WordPress", cat: "tools", tag: "CMS" },
   { name: "Vercel", cat: "tools", tag: "DEPLOY" },
   { name: "Railway", cat: "tools", tag: "DEPLOY" },
-  { name: "Playwright", cat: "tools", tag: "AUTOMATION" },
   { name: "Linux", cat: "tools", tag: "OS" },
   { name: "Testing QA", cat: "tools", tag: "QA" },
 ];
