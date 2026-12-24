@@ -9,9 +9,9 @@ Está en español e inglés, tiene tema oscuro y claro, asistente de IA y botone
 
 ## Demos
 
-| Bella Piel: reserva de turnos | Warranty API: documentación |
+| Bella Piel: reserva de turnos | Warranty API: en vivo |
 |---|---|
-| [![Demo de turnos](public/projects/bella-piel.jpg)](https://irina-dandrea.vercel.app/demos/bella-piel) | [![Documentación de la API](public/projects/warranty-api.jpg)](https://irina-dandrea.vercel.app/demos/warranty-api/index.html) |
+| [![Demo de turnos](public/projects/bella-piel.jpg)](https://irina-dandrea.vercel.app/demos/bella-piel) | [![Documentación de la API](public/projects/warranty-api.jpg)](https://warranty-api-delta.vercel.app/docs) |
 
 Los últimos cambios están en el [historial](CHANGELOG.md).
 

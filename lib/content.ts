@@ -267,8 +267,8 @@ export const projects: Project[] = [
     },
     stack: ["NestJS", "TypeScript", "Prisma", "PostgreSQL", "JWT", "Swagger"],
     repo: "https://github.com/irinadandrea/warranty-api",
-    demo: "/demos/warranty-api/index.html",
-    demoLabel: { es: "Ver documentación", en: "View API docs" },
+    demo: "https://warranty-api-delta.vercel.app/docs",
+    demoLabel: { es: "Probar la API", en: "Try the API" },
     image: "/projects/warranty-api.jpg",
   },
   {

@@ -10,6 +10,7 @@
 - Sección "Derecho + tecnología", idiomas y experiencia en estudio jurídico.
 - Abogacía (UNLP) en Formación y ubicación en Florencio Varela.
 - Imagen de vista previa para compartir el link.
+- Warranty API publicada en Vercel con base en Neon: el proyecto ahora enlaza a la API en vivo.
 
 ## 19/12/2026
 
