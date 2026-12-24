@@ -12,6 +12,7 @@
 - Imagen de vista previa para compartir el link.
 - Warranty API publicada en Vercel con base en Neon: el proyecto ahora enlaza a la API en vivo.
 - Programadores Argentina publicada (web, API y base de datos) con link a la demo en vivo.
+- Certificados de Fundación Integrar (IntegrarTEC 2.0) y PROEM en Formación.
 
 ## 19/12/2026
 

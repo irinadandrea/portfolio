@@ -431,9 +431,9 @@ export const education: { title: T; place: string; period: string; cert?: string
   { title: { es: "Capacitación Full Stack", en: "Full Stack Program" }, place: "Fundación Pescar", period: "2026 —" },
   { title: { es: "Ingeniería en Informática (3er año)", en: "Computer Engineering (3rd year)" }, place: "Universidad Nacional Arturo Jauretche — UNAJ", period: "2023 —" },
   { title: { es: "Abogacía (4to año)", en: "Law (4th year)" }, place: "Universidad Nacional de La Plata — UNLP", period: "2018 —" },
-  { title: { es: "Desarrollo Web Full Stack", en: "Full Stack Web Development" }, place: "Fundación Integrar", period: "2026" },
+  { title: { es: "Desarrollo Web Full Stack", en: "Full Stack Web Development" }, place: "Fundación Integrar", period: "2026", cert: "/certificados/integrartec-2026.png" },
   { title: { es: "ONE — Agentes de IA", en: "ONE — AI Agents" }, place: "Alura", period: "2026" },
-  { title: { es: "QA Tester", en: "QA Tester" }, place: "PROEM", period: "2025" },
+  { title: { es: "QA Tester", en: "QA Tester" }, place: "PROEM", period: "2025", cert: "https://view.pok.tech/c/8f768673-a7ae-4581-a2e5-32855711cbc4" },
   { title: { es: "Beca Back-End", en: "Back-End Scholarship" }, place: "Agencia de Habilidades para el Futuro", period: "2025" },
   { title: { es: "Desarrollo Front-End", en: "Front-End Development" }, place: "Fundación Mediapila", period: "2024" },
 ];
