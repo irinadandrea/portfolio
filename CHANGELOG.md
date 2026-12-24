@@ -3,6 +3,7 @@
 ## 24/12/2026
 
 - JobHunter: primera versión completa, con captura y link al código.
+- Demo web de JobHunter (`/demos/jobhunter`): usa los mismos archivos Python de la app, con Pyodide.
 
 ## 23/12/2026
 

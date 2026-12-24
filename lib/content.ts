@@ -339,11 +339,13 @@ export const projects: Project[] = [
       en: "Desktop app to track every job application: its status, when I sent it and what's left to do. Data stays on the computer.",
     },
     highlights: {
-      es: ["Alta, edición y búsqueda sin importar acentos", "Estados, favoritas y contadores", "Exportación a CSV para Excel o Google Sheets", "Tests de la base, la migración y la exportación"],
-      en: ["Create, edit and accent-insensitive search", "Statuses, favorites and counters", "CSV export for Excel or Google Sheets", "Tests for the database, migration and export"],
+      es: ["Alta, edición y búsqueda sin importar acentos", "Estados, favoritas y contadores", "Exportación a CSV para Excel o Google Sheets", "Demo web con el mismo código Python, corriendo en el navegador"],
+      en: ["Create, edit and accent-insensitive search", "Statuses, favorites and counters", "CSV export for Excel or Google Sheets", "Web demo running the same Python code in the browser"],
     },
     stack: ["Python", "CustomTkinter", "SQLite"],
     repo: "https://github.com/irinadandrea/JobHunter-AI",
+    demo: "/demos/jobhunter",
+    demoLabel: { es: "Probar demo", en: "Try the demo" },
     image: "/projects/jobhunter.jpg",
   },
   {
