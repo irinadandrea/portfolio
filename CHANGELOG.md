@@ -4,6 +4,7 @@
 
 - JobHunter: primera versión completa, con captura y link al código.
 - Demo web de JobHunter (`/demos/jobhunter`): usa los mismos archivos Python de la app, con Pyodide.
+- CV en español e inglés al día con Vigente, NorthPeak y JobHunter.
 
 ## 23/12/2026
 
