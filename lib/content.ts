@@ -287,6 +287,7 @@ export const projects: Project[] = [
     },
     stack: ["Next.js", "NestJS", "TypeScript", "Tailwind", "Zustand", "Zod"],
     repo: "https://github.com/irinadandrea/Integral-Full-Tec-Project",
+    demo: "https://integral-full-tec-eosin.vercel.app",
     image: "/projects/programadores-argentina.jpg",
   },
   {
