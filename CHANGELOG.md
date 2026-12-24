@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 24/12/2026
+
+- JobHunter: primera versión completa, con captura y link al código.
+
 ## 23/12/2026
 
 - Capturas en los proyectos y link a cada demo.

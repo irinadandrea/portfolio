@@ -65,13 +65,13 @@ export const ui = {
     now: {
       es: [
         "Capacitándome como Full Stack en Fundación Pescar",
-        "Desarrollando JobHunter AI, mi app para organizar búsquedas IT",
+        "Mejorando JobHunter, mi app para seguir postulaciones",
         "Cursando 3er año de Ingeniería en Informática (UNAJ)",
         "Cursando 4to año de Abogacía (UNLP)",
       ],
       en: [
         "Full Stack training at Fundación Pescar",
-        "Building JobHunter AI, my app to organize IT job searches",
+        "Improving JobHunter, my app to track job applications",
         "In my 3rd year of Computer Engineering (UNAJ)",
         "In my 4th year of Law (UNLP)",
       ],
@@ -330,19 +330,21 @@ export const projects: Project[] = [
   },
   {
     slug: "jobhunter-ai",
-    title: "JobHunter AI",
-    category: { es: "App de escritorio · En desarrollo", en: "Desktop app · In progress" },
+    title: "JobHunter",
+    category: { es: "App de escritorio", en: "Desktop app" },
     year: "2026",
     team: false,
     description: {
-      es: "Aplicación de escritorio para organizar la búsqueda laboral IT: ofertas, empresas, reclutadores y estadísticas.",
-      en: "Desktop app to organize an IT job search: openings, companies, recruiters and stats.",
+      es: "Aplicación de escritorio para seguir cada postulación: en qué estado está, cuándo la envié y qué falta hacer. Los datos quedan en la computadora.",
+      en: "Desktop app to track every job application: its status, when I sent it and what's left to do. Data stays on the computer.",
     },
     highlights: {
-      es: ["Sesión persistente de LinkedIn con Playwright", "Base de datos SQLite", "Interfaz con CustomTkinter en desarrollo", "Próximo: adaptación de CV con IA"],
-      en: ["Persistent LinkedIn session with Playwright", "SQLite database", "CustomTkinter interface in progress", "Next up: AI-tailored CVs"],
+      es: ["Alta, edición y búsqueda sin importar acentos", "Estados, favoritas y contadores", "Exportación a CSV para Excel o Google Sheets", "Tests de la base, la migración y la exportación"],
+      en: ["Create, edit and accent-insensitive search", "Statuses, favorites and counters", "CSV export for Excel or Google Sheets", "Tests for the database, migration and export"],
     },
-    stack: ["Python", "Playwright", "SQLite", "CustomTkinter"],
+    stack: ["Python", "CustomTkinter", "SQLite"],
+    repo: "https://github.com/irinadandrea/JobHunter-AI",
+    image: "/projects/jobhunter.jpg",
   },
   {
     slug: "bella-piel",
